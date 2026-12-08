@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Mosaic</string>
+    <string name="w_water">Water against your goal and pace, with one-tap adds</string>
+    <string name="w_mosaic">Your whole mosaic with streaks and stats</string>
+    <string name="w_checklist">Today: tick off habits and daily checks</string>
+    <string name="w_summary">Day score and every goal, including your own</string>
+    <string name="w_weight">Weight, 30-day change and goal</string>
+    <string name="w_food">Calories and protein, with one-tap saved foods</string>
+    <string name="w_sleep">Last night\'s sleep against your goal</string>
+    <string name="w_activity">Active minutes with quick +15 / +30</string>
+    <string name="w_tracker">Any habit or goal, with one-tap buttons</string>
+</resources>
